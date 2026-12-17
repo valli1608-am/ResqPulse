@@ -88,9 +88,8 @@ Current limitations:
 Uses simulated telemetry, SMS fallback, and hospital/blood-bank endpoints rather than live government 108/112 networks.
 
 7. Demo and Pitch Links
-Demo Video (1:56): Watch ResqPulse Demo
-Pitch Deck (PDF): View ResqPulse Pitch Deck
-
+Demo Video (1:56): https://1drv.ms/v/c/BD9FC3F260C3D1B6/IQCMiL1Iv23iQYl9uI3C8Tg2ASLaJQb10fON8dbav9xW8LM?e=nXtqvk
+Pitch Deck (PDF): https://1drv.ms/b/c/BD9FC3F260C3D1B6/IQD-ZRaebnfWSKbSVxYy21c4AXxoimVcv0ya3VSHw3jm3do?e=aSZ1Nw
 8. Team (Who Built What)
 K. N. L. Amrutha Valli — Concept, Prototype & Demo: Conceived the ResqPulse idea, built the working Proof of Concept (telemetry simulation, dashboard UI, biomechanical risk triage, split-resource dispatch, and escalation logic), and produced the 2-minute demo video.
 
