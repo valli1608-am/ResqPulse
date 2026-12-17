@@ -1,0 +1,5 @@
+Hospital,Distance,OT,CT,Surgeon,Neurosurgery,Blood_Units,Travel_Minutes
+Hospital A,9.5,Yes,Yes,Yes,Yes,0,14
+Hospital B,6.8,No,No,No,No,6,12
+Hospital C,12,Yes,Yes,Yes,Yes,4,18
+Clinic D,3.2,No,No,No,No,0,7
