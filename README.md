@@ -61,8 +61,8 @@ e-RaktKosh Freshness Check: Flags stale blood-bank stock timestamps ($>6\text{ h
    git clone [https://github.com/valli1608-am/ResqPulse.git](https://github.com/valli1608-am/ResqPulse.git)
    cd ResqPulse
 
- Install dependencies:
-```bash
+Install dependencies:
+bash
 pip install -r requirements.txt
 
 Run the Proof of Concept (PoC):
