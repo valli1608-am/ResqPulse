@@ -84,7 +84,7 @@ Current limitations:Uses simulated telemetry, SMS fallback, and hospital/blood-b
 
 ##7. Demo and Pitch Links
 Demo Video (1:56): https://1drv.ms/v/c/BD9FC3F260C3D1B6/IQCMiL1Iv23iQYl9uI3C8Tg2ASLaJQb10fON8dbav9xW8LM?e=nXtqvk
-Pitch Deck (PDF): 
+Pitch Deck (PDF): https://1drv.ms/b/c/BD9FC3F260C3D1B6/IQD-ZRaebnfWSKbSVxYy21c4AXxoimVcv0ya3VSHw3jm3do?e=aSZ1Nw
 
 
 ## 8. Team (Who Built What)
