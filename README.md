@@ -54,7 +54,6 @@ Edge-Case & False-Positive Safeguards:
 Low-Battery Shutdown Guard: Filters out graceful LOW_BATTERY_SHUTDOWN OS flags and sub-$3\text{G}$ events to prevent false ambulance dispatches.
 e-RaktKosh Freshness Check: Flags stale blood-bank stock timestamps ($>6\text{ hours}$) and triggers a 1-tap verification ping.
 
-
 ## 4. Setup and Run
 
 1. **Clone the repository:**
@@ -62,32 +61,39 @@ e-RaktKosh Freshness Check: Flags stale blood-bank stock timestamps ($>6\text{ h
    git clone [https://github.com/valli1608-am/ResqPulse.git](https://github.com/valli1608-am/ResqPulse.git)
    cd ResqPulse
 
-Bash
+ Install dependencies:
+```bash
 pip install -r requirements.txt
 
 Run the Proof of Concept (PoC):
-
 Bash
 python -m streamlit run app.py
 
-##5. Data & Components (Built vs. Simulated)
-This software PoC uses realistic, simulated datasets to demonstrate end-to-end orchestration without requiring live emergency network credentials:
+5. Data & Components (Built vs. Simulated)
+This software PoC uses realistic, simulated datasets to demonstrate end-to-end orchestration without requiring live emergency network access:
 
-Telemetry Inputs: Simulated highway crash scenarios (peak G-force, $\Delta v$, impact vector, GPS coordinates, and OS battery/shutdown flags).
+Telemetry Inputs: Simulated highway crash scenarios (peak G-force, Δv, impact vector, GPS coordinates, and OS battery/sensor state).
 
-Emergency Network: Mocked hospital capability profiles (Level-1 Trauma Centres with CT/OT availability) and simulated e-RaktKosh blood-bank inventory timestamps.
+Emergency Network: Mocked hospital capability profiles (Level-1 Trauma Centres with CT/OT availability) and simulated e-RaktKosh blood bank feeds.
+
 Communications: Simulated 2G/GSM 160-byte SMS fallback packets and 20-second SLA escalation timers.
 
-##6. Results & Current LimitationsWhat was tested:
-High-severity highway collision telemetry successfully triggers parallel Track 1 (108 ALS) and Track 2 (e-RaktKosh O-Negative) dispatch logic.Sub-$3\text{G}$ spikes (potholes / hard braking) and graceful LOW_BATTERY_SHUTDOWN flags are cleanly filtered out without triggering false dispatches.Unacknowledged alerts reliably escalate to the supervisor view after the 20-second SLA window.Stale blood-bank timestamps ($>6\text{ hours}$) correctly trigger the freshness warning.
-Current limitations:Uses simulated telemetry, SMS fallback, and hospital/blood-bank endpoints rather than live government 108/112 or e-RaktKosh APIs.Biomechanical triage thresholds are rule-based prototypes and will require validation against real-world crash datasets and clinical review before field deployment.
+6. Results & Current Limitations
+What was tested:
 
-##7. Demo and Pitch Links
-Demo Video (1:56): https://1drv.ms/v/c/BD9FC3F260C3D1B6/IQCMiL1Iv23iQYl9uI3C8Tg2ASLaJQb10fON8dbav9xW8LM?e=nXtqvk
-Pitch Deck (PDF): https://1drv.ms/b/c/BD9FC3F260C3D1B6/IQD-ZRaebnfWSKbSVxYy21c4AXxoimVcv0ya3VSHw3jm3do?e=aSZ1Nw
+High-severity highway collision telemetry successfully triggers parallel Track 1 (108 ALS) and Track 2 (e-RaktKosh O-Negative) dispatch.
 
+Current limitations:
 
-## 8. Team (Who Built What)
-- **K.N.L.Amrutha Valli ** — *Concept, Prototype & Demo:* Conceived the ResqPulse idea, built the working Proof of Concept (telemetry simulation, dashboard UI, biomechanical risk triage, split-resource dispatch, and escalation logic), and produced the 2-minute demo video.
-- **P. Sakshi Sanjana Naga Lakshmi** — *Pitch Deck & Research Support:* Assisted with structuring the problem framing, road safety impact research, and designed the pitch deck.
+Uses simulated telemetry, SMS fallback, and hospital/blood-bank endpoints rather than live government 108/112 networks.
+
+7. Demo and Pitch Links
+Demo Video (1:56): Watch ResqPulse Demo
+Pitch Deck (PDF): View ResqPulse Pitch Deck
+
+8. Team (Who Built What)
+K. N. L. Amrutha Valli — Concept, Prototype & Demo: Conceived the ResqPulse idea, built the working Proof of Concept (telemetry simulation, dashboard UI, biomechanical risk triage, split-resource dispatch, and escalation logic), and produced the 2-minute demo video.
+
+P. Sakshi Sanjana Naga Lakshmi — Pitch Deck & Research Support: Assisted with structuring the problem framing, road safety impact research, and designed the pitch deck.
+
 
